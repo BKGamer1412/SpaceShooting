@@ -1,4 +1,4 @@
-# Midterm Project — Space Shooting
+# Midterm Project - Space Shooting
 
 A demo endless runner game where you pilot a spaceship through space, dodging and shooting down UFOs firing laser beams and asteroids hurtling toward you.
 
@@ -27,6 +27,6 @@ A demo endless runner game where you pilot a spaceship through space, dodging an
 
 ## Authors
 
-- **Nguyễn Chí Cường** — 520H0451
-- **Nguyễn Huỳnh Hải Đăng** — 523H0010
-- **Nguyễn Anh Tuấn** — 520H0694
+- **Nguyễn Chí Cường** - 520H0451
+- **Nguyễn Huỳnh Hải Đăng** - 523H0010
+- **Nguyễn Anh Tuấn** - 520H0694
